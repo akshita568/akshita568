@@ -29,12 +29,12 @@
 <tr>
 <td>
 
-<img src="https://ghstats.dev/api/card?username=akshita568&theme=radical&hide_title=true&border_radius=15"/>
+<img src="https://github-readme-stats.vercel.app/api?username=akshita568&theme=dracula&show_icons=true&hide_border=true&count_private=true"/>
 
 </td>
 <td>
 
-<img src="https://streak-stats.demolab.com/?user=akshita568&theme=radical&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=akshita568&theme=dracula&hide_border=true"/>
 
 </td>
 </tr>
